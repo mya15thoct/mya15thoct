@@ -1,9 +1,20 @@
-## 👩‍💻 About me
+### Hi, I'm Ngan 👋
 
-I am currently an undergraduate student at the University of Information Technology (UIT), VNU-HCM.
+AI engineer working on **computer vision and multimodal retrieval**. Final-year Information Systems student at the University of Information Technology (UIT), VNU-HCM, and research intern at the Information Systems Laboratory (ISLab).
 
-Before focusing on Artificial Intelligence, I explored several projects in web development and data-related applications. Through this process, I gradually realized that I was more intellectually engaged by problems involving data, modeling, and decision-making, rather than purely system implementation.
+I like taking a model all the way: clean data splits with no leakage, honest baselines, and then a demo that people can actually use.
 
-This growing interest led me to Artificial Intelligence, where I found strong motivation in understanding how models learn, generalize, and adapt to complex real-world environments. Along the way, I also gained industry exposure through an internship experience.
+#### Featured projects
 
-However, I made a deliberate decision to pause my industry track in order to pursue in-depth AI research at my faculty laboratory. At this stage, my goal is to develop strong research capabilities in Artificial Intelligence and Deep Learning before entering the labor market as an AI R&D engineer.
+| Project | What it is | Status |
+|---|---|---|
+| [**HARP**](https://github.com/mya15thoct/isl-sentence) | Sign language video ⇄ English sentence retrieval from pose keypoints. 61.4% R@10 on 11,934 candidates, with a FastAPI web demo. | Graduation thesis, manuscript under review |
+| [**WICV-Net / VN2V-Weather**](https://github.com/mya15thoct/vehicles_dataset_model) | Cross-view vehicle re-identification in rain, night and daytime traffic, plus a new 100K-box benchmark. mAP 71.18% → 83.34%. | Under review at IEEE Access |
+| [**VSL Recognition**](https://github.com/mya15thoct/vsl-recognition) | Real-time sign recognition from webcam with MediaPipe keypoints and an MLP–LSTM model. | |
+| [**MST-Net**](https://github.com/mya15thoct/stock_prediction) | Multi-scale Transformer–CNN for Vietnamese stock price forecasting. | Published at ICTA |
+
+#### Tools
+
+Python · PyTorch · Hugging Face Transformers · TensorFlow/Keras · scikit-learn · OpenCV · MediaPipe · FastAPI · Streamlit · Git · Linux
+
+📫 ngantran15th.oct@gmail.com
