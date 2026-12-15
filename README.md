@@ -13,7 +13,7 @@
 
 - 🎓 Final-year Information Systems student at the **University of Information Technology (UIT), VNU-HCM**
 - 🔬 Research intern at the **Information Systems Laboratory (ISLab)**
-- 📄 First author of **2 published papers** (MAPR, ICTA) and **2 manuscripts under review**, including IEEE Access
+- 📄 First author of **3 published papers** and **2 manuscripts under review**, including IEEE Access
 - 🛠️ I like taking a model all the way: clean data splits with no leakage, honest baselines, then a demo people can actually use
 
 ### 🚀 Featured projects
