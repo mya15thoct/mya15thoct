@@ -16,33 +16,49 @@
 
 ## 🌸 About me
 
+<p align="center"><i>I like problems where the data is messy and the answer has to hold up in the real world:<br/>
+sign language read from body keypoints, vehicles matched across opposite camera views, prices in a volatile market.</i></p>
+
+<table align="center">
+<tr>
+<td align="center" width="25%"><h2>3</h2><sub>papers published<br/>as first author</sub></td>
+<td align="center" width="25%"><h2>2</h2><sub>manuscripts under review<br/>incl. <i>IEEE Access</i></sub></td>
+<td align="center" width="25%"><h2>100K+</h2><sub>annotated vehicle boxes<br/>in our new benchmark</sub></td>
+<td align="center" width="25%"><h2>119K</h2><sub>sign–sentence pairs<br/>cleaned for retrieval</sub></td>
+</tr>
+</table>
+
+### 🧭 How I work
+
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="33%" valign="top">
 
-- 🎓 Final-year **Information Systems** student at **UIT, VNU-HCM**
-- 🔬 Research intern at the **Information Systems Laboratory (ISLab)**
-- 📄 First author of **3 published papers** and **2 manuscripts under review**, including *IEEE Access*
-- 🛠️ I take a model all the way: leak-free data splits, honest baselines, then a demo people can actually use
-- 💬 Ask me about sign language AI, cross-view re-identification, or contrastive retrieval
+**🔍 Audit the data first**
+
+A naive split of a public sign-language benchmark leaked **81.7% of video IDs** across train and test. I found it, regrouped by source video, and only then trained.
 
 </td>
-<td width="40%" valign="top">
+<td width="33%" valign="top">
 
-```python
-ngan = {
-    "role":   "AI Engineer",
-    "focus":  ["computer vision",
-               "multimodal retrieval"],
-    "stack":  ["PyTorch", "FastAPI"],
-    "papers": {"published": 3,
-               "under_review": 2},
-}
-```
+**⚖️ Compare fairly**
+
+Parameter-matched baselines, several seeds and bootstrap confidence intervals, so a gain like **+0.046 R@10** is real, not noise. I also report what didn't work.
+
+</td>
+<td width="33%" valign="top">
+
+**🚀 Ship something usable**
+
+Research ends in a demo: a **FastAPI** search service and an offline **Streamlit** app that run on a plain CPU laptop.
 
 </td>
 </tr>
 </table>
+
+<p align="center">
+🎓 Final-year Information Systems student at <b>UIT, VNU-HCM</b> &nbsp;·&nbsp; 🔬 Research intern at <b>ISLab</b> &nbsp;·&nbsp; 💼 <b>Open to AI Engineer roles</b>
+</p>
 
 ## 🚀 Featured projects
 
