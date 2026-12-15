@@ -19,14 +19,12 @@
 <p align="center"><i>I like problems where the data is messy and the answer has to hold up in the real world:<br/>
 sign language read from body keypoints, vehicles matched across opposite camera views, prices in a volatile market.</i></p>
 
-<table align="center">
-<tr>
-<td align="center" width="25%"><h2>3</h2><sub>papers published<br/>as first author</sub></td>
-<td align="center" width="25%"><h2>2</h2><sub>manuscripts under review<br/>incl. <i>IEEE Access</i></sub></td>
-<td align="center" width="25%"><h2>100K+</h2><sub>annotated vehicle boxes<br/>in our new benchmark</sub></td>
-<td align="center" width="25%"><h2>119K</h2><sub>sign–sentence pairs<br/>cleaned for retrieval</sub></td>
-</tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"/>
+    <img src="assets/stats-light.svg" width="100%" alt="3 papers published as first author · 2 manuscripts under review · 100K+ annotated vehicle boxes · 119K sign–sentence pairs"/>
+  </picture>
+</p>
 
 ### 🧭 How I work
 
